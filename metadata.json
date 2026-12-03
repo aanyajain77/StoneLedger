@@ -1,0 +1,8 @@
+{
+  "name": "Stoneledger",
+  "description": "Building material inventory, dispatch rates, and worker order ledger for yard operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
